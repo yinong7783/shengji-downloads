@@ -1,2 +1,2 @@
-# shengji-downloads
-声记下载 / Shengji downloads
+# 声记下载
+完全离线语音转文字，内置中文模型，无任何联网功能。下载见 Releases 页面。
